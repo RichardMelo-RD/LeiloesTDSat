@@ -4,14 +4,14 @@
 
 O LeiloesTDSat é um sistema desktop para informatizar as rotinas de uma casa de leilões. A proposta é permitir o cadastro de produtos, a consulta dos itens cadastrados e o registro das vendas realizadas.
 
-O projeto está em desenvolvimento: as telas de cadastro e de listagem já existem, e já é possível cadastrar e listar produtos no banco de dados. A venda e a consulta de vendas serão implementadas na próxima etapa.
+O projeto está em desenvolvimento: as telas de cadastro, de listagem e de vendas estão prontas, e já é possível cadastrar, listar e vender produtos, além de consultar as vendas realizadas.
 
 ### Funcionalidades
 
 - [x] Cadastrar produtos com nome e valor
 - [x] Listar os produtos cadastrados
-- [ ] Vender um produto a partir do seu ID
-- [ ] Consultar os produtos vendidos
+- [x] Vender um produto a partir do seu ID
+- [x] Consultar os produtos vendidos
 
 ## Tecnologias utilizadas
 
