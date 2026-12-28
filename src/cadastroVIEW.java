@@ -144,11 +144,23 @@ public class cadastroVIEW extends javax.swing.JFrame {
 
     private void btnCadastrarActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_btnCadastrarActionPerformed
         ProdutosDTO produto = new ProdutosDTO();
-        String nome = cadastroNome.getText();
-        String valor = cadastroValor.getText();
+        String nome = cadastroNome.getText().trim();
+        String valor = cadastroValor.getText().trim();
         String status = "A Venda";
+        
+        if (nome.isEmpty()) {
+            JOptionPane.showMessageDialog(this, "Informe o nome do produto.");
+            return;
+        }
+        
+        try {
+            produto.setValor(Integer.parseInt(valor));
+        } catch (NumberFormatException erro) {
+            JOptionPane.showMessageDialog(this, "Informe um valor válido, usando apenas números inteiros.");
+            return;
+        }
+        
         produto.setNome(nome);
-        produto.setValor(Integer.parseInt(valor));
         produto.setStatus(status);
         
         ProdutosDAO produtodao = new ProdutosDAO();
