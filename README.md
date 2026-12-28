@@ -4,14 +4,14 @@
 
 O LeiloesTDSat é um sistema desktop para informatizar as rotinas de uma casa de leilões. A proposta é permitir o cadastro de produtos, a consulta dos itens cadastrados e o registro das vendas realizadas.
 
-O projeto está em desenvolvimento: as telas de cadastro e de listagem já existem, e as operações com o banco de dados ainda serão implementadas nas próximas etapas.
+O projeto está em desenvolvimento: as telas de cadastro e de listagem já existem, e já é possível cadastrar e listar produtos no banco de dados. A venda e a consulta de vendas serão implementadas na próxima etapa.
 
-### Funcionalidades previstas
+### Funcionalidades
 
-- Cadastrar produtos com nome e valor
-- Listar os produtos cadastrados
-- Vender um produto a partir do seu ID
-- Consultar os produtos vendidos
+- [x] Cadastrar produtos com nome e valor
+- [x] Listar os produtos cadastrados
+- [ ] Vender um produto a partir do seu ID
+- [ ] Consultar os produtos vendidos
 
 ## Tecnologias utilizadas
 
@@ -23,10 +23,10 @@ O projeto está em desenvolvimento: as telas de cadastro e de listagem já exist
 
 ## Como executar
 
-1. Crie um banco de dados chamado `uc11` no MySQL e importe o script disponibilizado com a atividade.
+1. Importe no MySQL o script `banco/uc11.sql`, que cria o banco `uc11` e a tabela `produtos`.
 2. Abra o projeto no NetBeans com o JDK 17 ou superior.
 3. Se necessário, ajuste o usuário e a senha do banco em `src/conectaDAO.java`.
-4. Execute a classe `cadastroVIEW`.
+4. Execute o projeto. A tela de cadastro (`cadastroVIEW`) será aberta.
 
 ## Autor
 
