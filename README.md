@@ -24,7 +24,7 @@ O projeto está em desenvolvimento: as telas de cadastro e de listagem já exist
 ## Como executar
 
 1. Crie um banco de dados chamado `uc11` no MySQL e importe o script disponibilizado com a atividade.
-2. Abra o projeto no NetBeans com o JDK 18 ou superior.
+2. Abra o projeto no NetBeans com o JDK 17 ou superior.
 3. Se necessário, ajuste o usuário e a senha do banco em `src/conectaDAO.java`.
 4. Execute a classe `cadastroVIEW`.
 
